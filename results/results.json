@@ -1,0 +1,112 @@
+[
+  {
+    "dataset": "Boston Housing",
+    "records": 506,
+    "features": 13,
+    "regression": [
+      {
+        "model_family": "KNN",
+        "best_config": "KNN k=3",
+        "validation_r2": 0.8464,
+        "test_r2": 0.6592,
+        "test_rmse": 5.2
+      },
+      {
+        "model_family": "Decision Tree",
+        "best_config": "Decision Tree depth=6",
+        "validation_r2": 0.9068,
+        "test_r2": 0.8197,
+        "test_rmse": 3.79
+      },
+      {
+        "model_family": "MLP",
+        "best_config": "MLP (256, 128)",
+        "validation_r2": 0.9207,
+        "test_r2": 0.8012,
+        "test_rmse": 3.98
+      },
+      {
+        "model_family": "KRR",
+        "best_config": "KRR poly d=4 alpha=1.0",
+        "validation_r2": 0.9224,
+        "test_r2": 0.7484,
+        "test_rmse": 4.47
+      }
+    ],
+    "classification": [
+      {
+        "model_family": "KNN",
+        "best_config": "KNN k=3",
+        "validation_accuracy": 0.8289,
+        "test_accuracy": 0.7763
+      },
+      {
+        "model_family": "Decision Tree",
+        "best_config": "Decision Tree depth=4",
+        "validation_accuracy": 0.9605,
+        "test_accuracy": 0.8289
+      },
+      {
+        "model_family": "MLP",
+        "best_config": "MLP (128, 64, 32)",
+        "validation_accuracy": 0.9211,
+        "test_accuracy": 0.8816
+      }
+    ]
+  },
+  {
+    "dataset": "Ames Housing",
+    "records": 2930,
+    "features": 27,
+    "regression": [
+      {
+        "model_family": "KNN",
+        "best_config": "KNN k=5",
+        "validation_r2": 0.7487,
+        "test_r2": 0.7819,
+        "test_rmse": 39648.16
+      },
+      {
+        "model_family": "Decision Tree",
+        "best_config": "Decision Tree depth=6",
+        "validation_r2": 0.8469,
+        "test_r2": 0.8108,
+        "test_rmse": 36931.71
+      },
+      {
+        "model_family": "MLP",
+        "best_config": "MLP (128, 64, 32)",
+        "validation_r2": 0.9237,
+        "test_r2": 0.8545,
+        "test_rmse": 32390.14
+      },
+      {
+        "model_family": "KRR",
+        "best_config": "KRR poly d=4 alpha=10.0",
+        "validation_r2": 0.9198,
+        "test_r2": 0.8537,
+        "test_rmse": 32473.54
+      }
+    ],
+    "classification": [
+      {
+        "model_family": "KNN",
+        "best_config": "KNN k=5",
+        "validation_accuracy": 0.9043,
+        "test_accuracy": 0.8977
+      },
+      {
+        "model_family": "Decision Tree",
+        "best_config": "Decision Tree depth=6",
+        "validation_accuracy": 0.9226,
+        "test_accuracy": 0.9
+      },
+      {
+        "model_family": "MLP",
+        "best_config": "MLP (64, 64)",
+        "validation_accuracy": 0.9271,
+        "test_accuracy": 0.9205
+      }
+    ]
+  }
+]

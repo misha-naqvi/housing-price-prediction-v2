@@ -1,0 +1,15 @@
+dataset,task,model_family,best_config,validation_r2,test_r2,test_rmse,validation_accuracy,test_accuracy
+Boston Housing,regression,KNN,KNN k=3,0.8464,0.6592,5.2,,
+Boston Housing,regression,Decision Tree,Decision Tree depth=6,0.9068,0.8197,3.79,,
+Boston Housing,regression,MLP,"MLP (256, 128)",0.9207,0.8012,3.98,,
+Boston Housing,regression,KRR,KRR poly d=4 alpha=1.0,0.9224,0.7484,4.47,,
+Boston Housing,classification,KNN,KNN k=3,,,,0.8289,0.7763
+Boston Housing,classification,Decision Tree,Decision Tree depth=4,,,,0.9605,0.8289
+Boston Housing,classification,MLP,"MLP (128, 64, 32)",,,,0.9211,0.8816
+Ames Housing,regression,KNN,KNN k=5,0.7487,0.7819,39648.16,,
+Ames Housing,regression,Decision Tree,Decision Tree depth=6,0.8469,0.8108,36931.71,,
+Ames Housing,regression,MLP,"MLP (128, 64, 32)",0.9237,0.8545,32390.14,,
+Ames Housing,regression,KRR,KRR poly d=4 alpha=10.0,0.9198,0.8537,32473.54,,
+Ames Housing,classification,KNN,KNN k=5,,,,0.9043,0.8977
+Ames Housing,classification,Decision Tree,Decision Tree depth=6,,,,0.9226,0.9
+Ames Housing,classification,MLP,"MLP (64, 64)",,,,0.9271,0.9205
